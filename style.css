@@ -1,0 +1,123 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  min-height: 100vh;
+  justify-content: center;
+  padding: 40px;
+  margin: 0;
+}
+
+/* Contenedor principal */
+.container {
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  width: 400px;
+
+  display: flex;
+  flex-direction: column; /* obliga a que hijos estén uno debajo del otro */
+  gap: 20px;             /* espacio entre título, formulario y lista */
+}
+
+/* Formulario */
+form {
+  display: flex;
+  flex-direction: column; /* inputs uno debajo del otro */
+  gap: 12px;
+}
+
+h1 {
+  text-align: center;
+  color: #0072ff;
+  margin-bottom: 10px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+form button {
+  background: #0072ff;
+  color: white;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #0056c7;
+}
+
+/* Contenedor de la lista */
+.lista-container {
+  background: #f8f9fa;
+  border: 2px dashed #0072ff;
+  border-radius: 10px;
+  min-height: 150px; /* Siempre muestra espacio aunque esté vacío */
+  padding: 12px;
+   gap: 10px;
+}
+
+#mensaje-vacio {
+  color: #555;
+  font-style: italic;
+  text-align: center;
+}
+
+/* Lista de personas */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.acciones {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.editar {
+  background: #ffc107;
+  color: #fff;
+}
+
+.editar:hover {
+  background: #e0a800;
+}
+
+.eliminar {
+  background: #dc3545;
+  color: #fff;
+}
+
+.eliminar:hover {
+  background: #a71d2a;
+}
